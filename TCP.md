@@ -5,3 +5,7 @@
 3. 客户端收到数据包后，向服务器发送带 ACK 标记（ACK=k+1）的数据包，客户端和服务器进入 ESTABLISHED 状态。
 
 ## 四次挥手
+
+参考：
+
+1. [TCP 的三次握手、四次挥手--非常详细讲解](https://blog.csdn.net/smileiam/article/details/78226816)
