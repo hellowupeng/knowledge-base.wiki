@@ -1,4 +1,4 @@
-- 闭包
+- [闭包](https://github.com/hellowupeng/knowledge-base/wiki/%E9%97%AD%E5%8C%85)
 - 内存管理模型
 - EventLoop
 - 内存泄露
