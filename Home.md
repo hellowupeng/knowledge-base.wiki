@@ -1,1 +1,1 @@
-Welcome to the knowledge-base-web wiki!
+Welcome to the knowledge-base wiki!
