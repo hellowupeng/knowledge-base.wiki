@@ -1,0 +1,2 @@
+- HTTP 缓存
+- Cookie 跨域
